@@ -1,0 +1,76 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  position: relative;
+  display: flex;
+  height: 100vh;
+  font-family: "Roboto", sans-serif;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  flex: 1;
+  background-color: darkred;
+  border: 3px solid black;
+}
+.col button {
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  outline: none;
+  cursor: pointer;
+}
+.col h2 {
+  font-size: 30px;
+  transition: background 0.3s;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.col h2:hover {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+.copy-palette {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.copy-all {
+  display: flex;
+  flex: 0;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  color: white;
+  background: black;
+  border-radius: 8px;
+  border: 1px solid rgba(30, 30, 30, 0.808);
+  transition: background 0.5s ease;
+}
+.copy-all:hover {
+  background: rgba(255, 255, 255, 0.775);
+  color: black;
+}
+.copied {
+  display: block;
+  padding: 5px 10px;
+  background: green;
+  color: whitesmoke;
+  border-radius: 8px;
+  border: 1px solid black;
+  margin-bottom: 5px;
+  transition: display 0.5s ease-in;
+}
+.copied.hide {
+  display: none;
+  transition: display 0.5s ease-out;
+}
